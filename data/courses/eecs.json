@@ -1,7 +1,430 @@
 [
-  { "id": "EECS 280", "title": "Programming and Introductory Data Structures",
-    "credits": 4, "description": "Paste the official description." },
-  { "id": "EECS 281", "title": "Data Structures and Algorithms",
-    "credits": 4, "description": "Paste the official description.",
-    "prereq": { "all": ["EECS 280", { "any": ["EECS 203", "MATH 465"] }] } }
+  {
+    "id": "EECS 183",
+    "title": "Elementary Programming Concepts",
+    "credits": 4,
+    "description": "Fundamental concepts and skills of programming in a high-level language. Flow of control: selection, iteration, subprograms. Data structures: strings, arrays, records, lists, tables. Algorithms using selection and iteration (decision making, finding maxima/minima, searching, sorting, simulation, etc.) Good program design, structure and style are emphasized. Testing and debugging.",
+    "notes": "No credit if you have credit for EECS 280 or 281. Credit for only one of EECS 180, 183, ENGR 101, ENGR 151."
+  },
+  {
+    "id": "EECS 201",
+    "title": "Computer Science Pragmatics",
+    "credits": 1,
+    "description": "The essentials of using a computer effectively. Topics covered include shells, environment, scripting, Makefiles, compilers, debugging tools, and version control.",
+    "prereq": {
+      "any": [
+        "EECS 180",
+        "EECS 183",
+        "ENGR 101",
+        "ENGR 151",
+        "ROB 102",
+        {
+          "concurrentOk": "EECS 280"
+        },
+        {
+          "concurrentOk": "EECS 281"
+        }
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 203",
+    "title": "Discrete Mathematics",
+    "credits": 4,
+    "description": "Introduction to the mathematical foundations of computer science. Topics covered include: propositional and predicate logic, set theory, functions and relations, growth of functions and asymptotic notation, introduction to algorithms, elementary combinatorics, and graph theory, and discrete probability theory.",
+    "prereq": {
+      "any": [
+        "MATH 115",
+        "MATH 116",
+        "MATH 119",
+        "MATH 120",
+        "MATH 121",
+        "MATH 156",
+        "MATH 175",
+        "MATH 176",
+        "MATH 185",
+        "MATH 186",
+        "MATH 214",
+        "MATH 215",
+        "MATH 216",
+        "MATH 217",
+        "MATH 255",
+        "MATH 256",
+        "MATH 285",
+        "MATH 286",
+        "MATH 295",
+        "MATH 296",
+        "MATH 417",
+        "MATH 419"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 270",
+    "title": "Introduction to Logic Design",
+    "credits": 4,
+    "description": "Boolean algebra, digital design techniques, logic gates, logic and state minimization, standard combinational circuits, latches and flip-flops, sequential circuits, synthesis of synchronous sequential circuits, state machines, FPGAs, memories, arithmetic circuits, and computer-aided design. Laboratory involves CAD-based design implemented on an FPGA including elementary interfacing.",
+    "prereq": {
+      "any": [
+        "EECS 180",
+        "EECS 183",
+        "ENGR 101",
+        "ENGR 151",
+        "ROB 102",
+        {
+          "concurrentOk": "EECS 280"
+        }
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 280",
+    "title": "Programming and Introductory Data Structures",
+    "credits": 4,
+    "description": "Algorithm development and effective programming, top-down analysis, structured programming, testing and program correctness. Program language syntax and static and runtime semantics. Scope, procedure instantiation, recursion, abstract data types and parameter passing methods. Structured data types, pointers, linked data structures, stacks, queues, arrays, records and trees.",
+    "prereq": {
+      "any": [
+        "EECS 180",
+        "EECS 183",
+        "ENGR 101",
+        "ENGR 151",
+        "ROB 102"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 281",
+    "title": "Data Structures and Algorithms",
+    "credits": 4,
+    "description": "Introduction to algorithm analysis and O-notation; Fundamental data structures including lists, stacks, queues, priority queues, hash tables, binary trees, search trees, balanced trees, and graphs; searching and sorting algorithms; recursive algorithms; basic graph algorithms; introduction to greedy algorithms and divide and conquer strategy. Several programming assignments.",
+    "prereq": {
+      "all": [
+        "EECS 280",
+        {
+          "any": [
+            "EECS 203",
+            "MATH 465",
+            "MATH 565"
+          ]
+        }
+      ]
+    },
+    "minGrade": "C",
+    "notes": "Advised: minimum 2.5 GPA across enforced prerequisites."
+  },
+  {
+    "id": "EECS 370",
+    "title": "Introduction to Computer Organization",
+    "credits": 4,
+    "description": "Basic concepts of computer organization and hardware. Instructions executed by a processor and how to use these instructions in simple assembly-language programs. Stored-program concept. Datapath and control for multiple implementations of a processor. Performance evaluation, pipelining, caches, virtual memory, input/output.",
+    "prereq": {
+      "all": [
+        "EECS 280",
+        {
+          "any": [
+            "EECS 203",
+            "MATH 465",
+            "MATH 565",
+            "EECS 270"
+          ]
+        }
+      ]
+    },
+    "notes": "Confirm the minimum grade; none was found."
+  },
+  {
+    "id": "EECS 373",
+    "title": "Introduction to Embedded System Design",
+    "credits": 4,
+    "description": "Principles of designing application-specific computer systems that interact with the physical world. Covers memory-mapped I/O, interrupts, analog interfacing, microprocessors, reconfigurable hardware, sensors, and actuators. Complex hardware/software system design and implementation. Substantial student-defined team design project.",
+    "prereq": {
+      "all": [
+        "EECS 270",
+        "EECS 370"
+      ]
+    },
+    "minGrade": "C",
+    "notes": "Requires junior standing or higher."
+  },
+  {
+    "id": "EECS 376",
+    "title": "Foundations of Computer Science",
+    "credits": 4,
+    "description": "An introduction to theory of computation. Models of computation: finite state machines, Turing machines. Decidable and undecidable problems. Polynomial time computability and paradigms of algorithm design. Computational complexity emphasizing NP-hardness. Coping with intractability. Exploiting intractability: cryptography.",
+    "prereq": {
+      "all": [
+        "EECS 280",
+        {
+          "any": [
+            "EECS 203",
+            "MATH 465",
+            "MATH 565"
+          ]
+        }
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 388",
+    "title": "Introduction to Computer Security",
+    "credits": 4,
+    "description": "Introduction to the principles and practices of computer security as applied to software, host systems, and networks. Covers the foundations of building, using and managing secure systems. Topics include standard cryptographic functions and protocols, threats and defenses for real-world systems, incident response, and computer forensics.",
+    "prereq": "EECS 281",
+    "minGrade": "C",
+    "notes": "Advised: EECS 201 and 370."
+  },
+  {
+    "id": "EECS 440",
+    "title": "Extended Reality for Social Impact",
+    "credits": 4,
+    "description": "Design, development, and application of virtual and augmented reality software for social impact. Topics include: virtual reality, augmented reality, game engines, ethics / accessibility, interaction design patterns, agile project management, stakeholder outreach, XR history / culture, and portfolio construction. Student teams develop and exhibit socially impactful new VR / AR applications.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 441",
+    "title": "Mobile App Development for Entrepreneurs",
+    "credits": 4,
+    "description": "Best practices in the software engineering of mobile applications and best practices of software entrepreneurs in the design, production and marketing of mobile apps. Students will engage in the hands-on practice of entrepreneurship by actually inventing, building and marketing their own mobile apps.",
+    "prereq": "EECS 281",
+    "minGrade": "C",
+    "notes": "Requires senior standing and 4+ credits of upper-level CS or CE electives."
+  },
+  {
+    "id": "EECS 442",
+    "title": "Computer Vision",
+    "credits": 4,
+    "description": "An introduction to 2D and 3D computer vision. Topics include: cameras models, the geometry of multiple views; shape reconstruction methods from visual cues; low-level image processing techniques such as feature detection; high-level vision problems such as object recognition and scene understanding.",
+    "prereq": {
+      "all": [
+        "EECS 281",
+        {
+          "any": [
+            "MATH 214",
+            "MATH 217",
+            "MATH 296",
+            "MATH 417",
+            "MATH 419",
+            "ROB 101"
+          ]
+        }
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 445",
+    "title": "Introduction to Machine Learning",
+    "credits": 4,
+    "description": "Theory and implementation of state-of-the-art machine learning algorithms for large-scale real-world applications. Topics include supervised learning (regression, classification, kernel methods, neural networks, and regularization) and unsupervised learning (clustering, density estimation, and dimensionality reduction). For each topic, mathematical principles, key algorithmic ideas, and implementation will be highlighted.",
+    "prereq": {
+      "all": [
+        "EECS 281",
+        {
+          "any": [
+            "MATH 214",
+            "MATH 217",
+            "MATH 296",
+            "MATH 417",
+            "MATH 419",
+            "ROB 101"
+          ]
+        }
+      ]
+    },
+    "minGrade": "C",
+    "notes": "Advised: STATS 250 or equivalent."
+  },
+  {
+    "id": "EECS 470",
+    "title": "Computer Architecture",
+    "credits": 4,
+    "description": "Design and organization of a computer’s components including processors, memories, peripherals, and I/Os. Examines and defines trade-offs on how hardware and software interact to perform tasks efficiently. Topics include instruction sets, speculation, parallel execution, memory hierarchies, branch prediction, virtual memory, cache design, and multiprocessing. Students gain insights into hardware algorithm implementation by designing processor components using an HDL.",
+    "prereq": {
+      "all": [
+        "EECS 370",
+        "EECS 270"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 477",
+    "title": "Introduction to Algorithms",
+    "credits": 4,
+    "description": "Fundamental techniques for designing efficient algorithms and basic mathematical methods for analyzing their performance. Paradigms for algorithm design: divide-and-conquer, greedy methods, graph search techniques, dynamic programming. Design of efficient data structures and analysis of the running time and space requirements of algorithms in the worst and average cases.",
+    "prereq": {
+      "all": [
+        "EECS 281",
+        "EECS 376"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 478",
+    "title": "Logic Circuit Synthesis and Optimization",
+    "credits": 4,
+    "description": "Advanced design of logic circuits. Technology constraints. Theoretical foundations. Computer-aided design algorithms. Two-level and multilevel optimization of combinational circuits. Optimization of finite-state machines. High-level synthesis techniques: modeling, scheduling and binding. Verification and testing. Emerging technologies. Lab projects on CAD software development",
+    "prereq": {
+      "all": [
+        "EECS 203",
+        "EECS 270"
+      ]
+    },
+    "minGrade": "C",
+    "notes": "Requires senior or graduate standing."
+  },
+  {
+    "id": "EECS 479",
+    "title": "Introduction to Quantum Computing",
+    "credits": 4,
+    "description": "A practical approach towards exploring how each layer of the computing stack is impacted by quantum computing. Quantum logic design using classical oracles, phase kickback, and entanglement. Quantum algorithms including Deutsch-Jozsa, Grover’s, and Shor’s. Error correction schemes including Shor and Steane codes. Building fault-tolerant architectures. Several programming assignments. ",
+    "prereq": {
+      "all": [
+        "EECS 280",
+        "EECS 370"
+      ]
+    },
+    "minGrade": "C",
+    "notes": "Advised: MATH 214 or other linear algebra."
+  },
+  {
+    "id": "EECS 480",
+    "title": "Social Computing Systems",
+    "credits": 4,
+    "description": "Design and creation of computing systems that mediate, facilitate , or augment social interactions. Introduces social computing research, and relevant web-based tools for creating systems that allow multiple users to interact.  A team project provides experience designing a system with multiple stake holders and constraints, and building a complex interactive multi-user system.",
+    "prereq": {
+      "any": [
+        "EECS 485",
+        "EECS 493"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 481",
+    "title": "Software Engineering",
+    "credits": 4,
+    "description": "Pragmatic aspects of the production of software systems, dealing with structuring principles, design methodologies and informal analysis. Emphasis is given to development of large, complex software systems. A term project is usually required.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 482",
+    "title": "Introduction to Operating Systems",
+    "credits": 4,
+    "description": "Operating system design and implementation: multi-tasking; concurrency and synchronization; inter-process communication; deadlock; scheduling; resource allocation; memory and storage management; input-output; file systems; protection and security. Students write several substantial programs dealing with concurrency and synchronization in a multi-task environment, with file systems and with memory management.",
+    "prereq": {
+      "all": [
+        "EECS 281",
+        "EECS 370"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 483",
+    "title": "Compiler Construction",
+    "credits": 4,
+    "description": "Introduction to compiler construction. Topics covered will include the following: lexical scanning, parsing (top-down and bottom-up), abstract syntax trees, semantic analysis, code generation and optimization. Students will build a working compiler for a high-level programming language.",
+    "prereq": {
+      "all": [
+        "EECS 281",
+        "EECS 370"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 484",
+    "title": "Database Management Systems",
+    "credits": 4,
+    "description": "Concepts and methods for the design, creation, query and management of large enterprise databases. Functions and characteristics of the leading database management systems. Query languages such as SQL, forms, embedded SQL, and application development tools. Database design, integrity, normalization, access methods, query optimization, transaction management and concurrency control and recovery.",
+    "prereq": "EECS 281",
+    "minGrade": "C",
+    "notes": "EECS 403 with a B also counts."
+  },
+  {
+    "id": "EECS 485",
+    "title": "Web Systems",
+    "credits": 4,
+    "description": "Concepts surrounding web systems, applications, and internet scale distributed systems. Topics covered include client/server protocols, security, information retrieval and search engines, scalable data processing, and fault tolerant systems. The course has substantial projects involving development of web applications and web systems.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 486",
+    "title": "Information Retrieval and Web Search",
+    "credits": 4,
+    "description": "Covers background and recent advances in information retrieval (IR): indexing, processing, querying, classifying data. Basic retrieval models, algorithms, and IR system implementations. Focuses on textual data, but also looks at images/videos, music/audio, and geospatial information. Web search, including Web crawling, link analysis, search engine development, social media, and crowdsourcing.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 487",
+    "title": "Introduction to Natural Language Processing",
+    "credits": 4,
+    "description": "Fundamental theories and practical methods in natural language processing (NLP). Topics include syntax and parsing, lexical semantics and compositional semantics, discourse analysis, as well as applications in information extraction, sentiment analysis, question answering, summarization, dialogue systems, machine translation, and text generation.",
+    "notes": "Advised, not enforced: EECS 281 with C or better."
+  },
+  {
+    "id": "EECS 489",
+    "title": "Computer Networks",
+    "credits": 4,
+    "description": "Protocols and architectures of computer networks with a specific focus on the Internet. Topics include socket programming, naming and addressing, video streaming and content distribution, flow and congestion control, routing, and cloud, datacenter, and software-defined networks. Students write several substantial programs implementing protocols at different layers of the network stack.",
+    "prereq": {
+      "all": [
+        "EECS 281",
+        "EECS 370"
+      ]
+    },
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 490",
+    "title": "Programming Languages",
+    "credits": 4,
+    "description": "Programming languages are rich mathematical structures and powerful user interfaces. Student will learn about modern languages from the perspective of both language designers and users, building up from mathematical first principles, and covering human factors in language design, language prototyping, and techniques for reasoning about program behavior.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 492",
+    "title": "Introduction to Artificial Intelligence",
+    "credits": 4,
+    "description": "Introduction to the core concepts of AI, organized around building computational agents. Emphasizes the application of AI techniques.  Topics include search, logic, knowledge representation, reasoning, planning, decision making under uncertainty, and machine learning.",
+    "prereq": "EECS 281",
+    "minGrade": "C",
+    "notes": "Prerequisite cannot be pass/fail. No credit for both EECS 492 and CSE 592."
+  },
+  {
+    "id": "EECS 493",
+    "title": "User Interface Development",
+    "credits": 4,
+    "description": "Concepts and techniques for designing computer system user interfaces to be easy to learn and use, with an introduction to their implementation. Task analysis, design of functionality, display and interaction design, and usability evaluation. Interface programming using an object-oriented application framework. Fluency in a standard object-oriented programming language is assumed.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 494",
+    "title": "Computer Game Design and Development",
+    "credits": 4,
+    "description": "Design, development, and application of digital games. Topics include: game engines, design patterns, shaders and graphics programming, agile development methods, iterative game/experience design, project management and resource allocation, virtual reality, classic games, multidisciplinary relationships, product exhibition, and portfolio construction. Students work in teams to develop and exhibit new games.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  },
+  {
+    "id": "EECS 497",
+    "title": "Human-Centered Software Design and Development",
+    "credits": 4,
+    "description": "Team-based, user-centered design and development of complex software systems incorporating effective design strategies and project management methodologies. Topics include customer discovery, contextual inquiry, prototyping, process models, creative problem solving, inclusive thinking, team dynamics, social concerns, and testing strategies. Teams of 3-5 students complete projects based primarily on their individual interests.",
+    "prereq": "EECS 281",
+    "minGrade": "C"
+  }
 ]
