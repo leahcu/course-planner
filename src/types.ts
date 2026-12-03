@@ -40,7 +40,7 @@ export interface TermData {
 
 export interface StudentRecord {
   completed: { courseId: string; grade: string; credits: number; term: string }[];
-  inProgress: string[];
+  inProgress: { courseId: string; credits: number; term: string }[];  // changed
   programs: string[];
 }
 
