@@ -10,6 +10,7 @@
     "test": "vitest"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
     "csv-parse": "^7.0.3",
     "next": "16.5.0",
     "react": "19.3.1",
