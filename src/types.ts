@@ -1,11 +1,17 @@
-export type Prereq = string | { all: Prereq[] } | { any: Prereq[] };
+export type Prereq =
+  | string
+  | { concurrentOk: string } // taken before, or in the same term
+  | { all: Prereq[] }
+  | { any: Prereq[] };
 
 export interface Course {
   id: string;
   title: string;
   credits: number;
   description: string;
-  prereq?: Prereq;
+  prereq?: Prereq; // enforced course prerequisites only
+  minGrade?: string;
+  notes?: string; // conditions the code can't check: show these to the student
 }
 
 export interface Meeting {
@@ -41,10 +47,13 @@ export interface StudentRecord {
 export type Requirement =
   | { type: "all"; name: string; courses: string[] }
   | { type: "pick"; name: string; count: number; courses: string[] }
-  | { type: "credits"; name: string; credits: number; courses: string[] };
+  | { type: "credits"; name: string; credits: number; courses: string[] }
+  | { type: "oneSet"; name: string; sets: string[][] }; // finish any one whole set
 
 export interface Program {
   id: string;
   name: string;
+  minGrade?: string; // lowest grade that counts toward the major
   requirements: Requirement[];
+  notes?: string[]; // rules the code doesn't check yet
 }
