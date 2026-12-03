@@ -1,0 +1,7 @@
+[
+  { "id": "EECS 280", "title": "Programming and Introductory Data Structures",
+    "credits": 4, "description": "Paste the official description." },
+  { "id": "EECS 281", "title": "Data Structures and Algorithms",
+    "credits": 4, "description": "Paste the official description.",
+    "prereq": { "all": ["EECS 280", { "any": ["EECS 203", "MATH 465"] }] } }
+]
